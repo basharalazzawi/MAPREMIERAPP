@@ -1,0 +1,8 @@
+.icon:hover {
+  transition: 0.3s;
+}
+
+.icon:hover {
+  filter: brightness(0) invert(1); /* transforme l'image en blanc */
+ 
+}
